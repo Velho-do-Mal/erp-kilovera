@@ -1,4 +1,4 @@
-"""Design system do BK ERP: CSS, formatação, cabeçalhos, KPIs, badges e gráficos."""
+"""Design system do Kilovera ERP: CSS, formatação, cabeçalhos, KPIs, badges e gráficos."""
 from __future__ import annotations
 
 import html
@@ -24,7 +24,7 @@ from pathlib import Path as _Path
 
 _LOGO_FILE = _Path(__file__).resolve().parent.parent / "assets" / "icon.png"
 _LOGO_B64 = _b64.b64encode(_LOGO_FILE.read_bytes()).decode() if _LOGO_FILE.exists() else ""
-LOGO_SVG = (f'<img src="data:image/png;base64,{_LOGO_B64}" alt="BK" '
+LOGO_SVG = (f'<img src="data:image/png;base64,{_LOGO_B64}" alt="Kilovera" '
             'style="width:100%;height:100%;object-fit:cover;border-radius:22%;display:block"/>')
 LOGO_PATH = str(_LOGO_FILE)
 
@@ -192,7 +192,7 @@ div[data-testid="stForm"]{ background:var(--bk-card); box-shadow:var(--bk-shadow
 /* marca no topo da sidebar */
 [data-testid="stSidebarHeader"] > div:first-child{ display:flex; align-items:center; gap:10px; }
 img[data-testid="stSidebarLogo"]{ height:38px !important; width:38px; object-fit:cover; border-radius:10px; }
-[data-testid="stSidebarHeader"] > div:first-child::after{ content:"BK ERP"; font-family:Sora,Inter,sans-serif; font-weight:700; font-size:1.12rem; color:#F8FAFC; letter-spacing:-.01em; }
+[data-testid="stSidebarHeader"] > div:first-child::after{ content:"Kilovera"; font-family:Sora,Inter,sans-serif; font-weight:700; font-size:1.12rem; color:#F8FAFC; letter-spacing:-.01em; }
 
 /* sidebar user */
 .bk-side-brand{ display:flex; align-items:center; gap:10px; padding:2px 4px 6px; }

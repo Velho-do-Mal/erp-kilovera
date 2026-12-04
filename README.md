@@ -1,6 +1,6 @@
-# BK ERP — Streamlit
+# Kilovera ERP — Streamlit
 
-Versão Streamlit do BK ERP (empresa única, sem multi-tenant), com interface padronizada
+Versão Streamlit do Kilovera ERP (empresa única, sem multi-tenant), com interface padronizada
 e todos os módulos do sistema Django original.
 
 ## Executar localmente
@@ -19,7 +19,7 @@ Abra http://localhost:8501 e entre com **admin / velhodomal1976**
 
 - **Neon (Postgres):** copie `.streamlit/secrets.toml.example` para `.streamlit/secrets.toml` e coloque a URL em `DATABASE_URL`
   (ou defina a variável de ambiente `DATABASE_URL`). As tabelas do app são criadas na primeira execução.
-- **Sem configuração:** usa SQLite local em `data/bk_erp.db`.
+- **Sem configuração:** usa SQLite local em `data/kilovera.db`.
 
 ### Importar dados do ERP Django
 

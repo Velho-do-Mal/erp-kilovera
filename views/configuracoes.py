@@ -73,10 +73,10 @@ if user["admin"]:
         eng = db.get_engine()
         st.markdown(f"**Banco em uso:** `{eng.dialect.name}`")
         if db.is_sqlite():
-            path = db.DATA_DIR / "bk_erp.db"
+            path = db.DATA_DIR / "kilovera.db"
             st.caption(f"Arquivo: `{path}`")
             if path.exists():
-                st.download_button("Baixar backup do banco (.db)", path.read_bytes(), file_name="bk_erp_backup.db", icon=":material/download:")
+                st.download_button("Baixar backup do banco (.db)", path.read_bytes(), file_name="kilovera_backup.db", icon=":material/download:")
             st.info("Para produção (Railway/Neon), defina a variável de ambiente `DATABASE_URL` com a URL do Postgres.", icon=":material/info:")
         else:
             st.caption("Postgres gerenciado — utilize o backup do provedor (Railway/Neon).")

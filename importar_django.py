@@ -1,4 +1,4 @@
-"""Importa os dados do ERP Django (db.sqlite3) para o banco do BK ERP Streamlit.
+"""Importa os dados do ERP Django (db.sqlite3) para o banco do Kilovera ERP Streamlit.
 
 Uso:
     python importar_django.py [origem] [--limpar] [--empresa=ID | --todas]

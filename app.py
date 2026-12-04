@@ -1,4 +1,4 @@
-"""BK ERP — aplicação Streamlit.
+"""Kilovera ERP — aplicação Streamlit.
 
 Executar:  streamlit run app.py
 """
@@ -17,7 +17,7 @@ from core import auth, db  # noqa: E402
 from core.crud import show_toast  # noqa: E402
 from core.ui import LOGO_PATH, inject_css, sidebar_user  # noqa: E402
 
-st.set_page_config(page_title="BK ERP", page_icon=LOGO_PATH, layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="Kilovera ERP", page_icon=LOGO_PATH, layout="wide", initial_sidebar_state="expanded")
 
 db.get_engine()  # cria esquema e usuário admin na primeira execução
 

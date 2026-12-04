@@ -14,8 +14,8 @@ STATUS_PROJETO = {
 }
 STATUS_TAREFA = {"nao-iniciado": "Não iniciado", "em-andamento": "Em andamento", "concluido": "Concluído", "atrasado": "Atrasado"}
 STATUS_DOC_CONTROLE = {
-    "nao_iniciado": "Não iniciado", "em_andamento": "Em andamento - BK", "em_analise": "Em análise - Cliente",
-    "em_revisao": "Em revisão - BK", "concluido": "Concluído", "cancelado": "Cancelado",
+    "nao_iniciado": "Não iniciado", "em_andamento": "Em andamento - Kilovera", "em_analise": "Em análise - Cliente",
+    "em_revisao": "Em revisão - Kilovera", "concluido": "Concluído", "cancelado": "Cancelado",
 }
 
 STATUS_PROPOSTA = {

@@ -1,4 +1,4 @@
-"""Camada de dados do BK ERP (Streamlit).
+"""Camada de dados do Kilovera ERP (Streamlit).
 
 SQLAlchemy Core com esquema portátil: roda em SQLite (padrão, arquivo local)
 ou Postgres (Railway/Neon) definindo a variável de ambiente DATABASE_URL.
@@ -474,7 +474,7 @@ def _database_url() -> str:
             url = "postgresql+psycopg2://" + url[len("postgresql://"):]
         return url
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    return f"sqlite:///{(DATA_DIR / 'bk_erp.db').as_posix()}"
+    return f"sqlite:///{(DATA_DIR / 'kilovera.db').as_posix()}"
 
 
 @st.cache_resource(show_spinner=False)

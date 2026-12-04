@@ -71,8 +71,8 @@ def login_screen() -> None:
         st.html(f"""
         <div class="bk-login-brand">
           <div class="bk-login-logo">{LOGO_SVG}</div>
-          <div class="bk-login-title">BK ERP</div>
-          <div class="bk-login-sub">Gestão integrada · Engenharia &amp; Tecnologia</div>
+          <div class="bk-login-title">Kilovera</div>
+          <div class="bk-login-sub">ERP · Gestão empresarial integrada</div>
         </div>
         """)
         with st.form("login", border=True):
@@ -91,5 +91,5 @@ def login_screen() -> None:
             else:
                 st.session_state.login_falhas += 1
                 st.error("Usuário ou senha inválidos.", icon=":material/error:")
-        st.html('<div class="bk-login-foot">© BK Engenharia e Tecnologia</div>')
+        st.html('<div class="bk-login-foot">© Kilovera</div>')
     st.stop()
